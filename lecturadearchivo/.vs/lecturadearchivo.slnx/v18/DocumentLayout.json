@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\lecturadearchivo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{318DF61D-8CF0-493C-BC01-5B084481F2F3}|lecturadearchivo\\lecturadearchivo.vcxproj|C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\lecturadearchivo\\lecturadearchivo\\lecturadearchivo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{318DF61D-8CF0-493C-BC01-5B084481F2F3}|lecturadearchivo\\lecturadearchivo.vcxproj|solutionrelative:lecturadearchivo\\lecturadearchivo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lecturadearchivo.cpp",
+              "DocumentMoniker": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\lecturadearchivo\\lecturadearchivo\\lecturadearchivo.cpp",
+              "RelativeDocumentMoniker": "lecturadearchivo\\lecturadearchivo.cpp",
+              "ToolTip": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\lecturadearchivo\\lecturadearchivo\\lecturadearchivo.cpp",
+              "RelativeToolTip": "lecturadearchivo\\lecturadearchivo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-29T13:40:49.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

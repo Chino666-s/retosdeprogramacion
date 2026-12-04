@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\minusculasmayusculas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{781CD7DB-9674-4C4A-BE2C-52AFE39356EE}|minusculasmayusculas\\minusculasmayusculas.vcxproj|C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\minusculasmayusculas\\minusculasmayusculas\\minusculasmayusculas.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{781CD7DB-9674-4C4A-BE2C-52AFE39356EE}|minusculasmayusculas\\minusculasmayusculas.vcxproj|solutionrelative:minusculasmayusculas\\minusculasmayusculas.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "minusculasmayusculas.cpp",
+              "DocumentMoniker": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\minusculasmayusculas\\minusculasmayusculas\\minusculasmayusculas.cpp",
+              "RelativeDocumentMoniker": "minusculasmayusculas\\minusculasmayusculas.cpp",
+              "ToolTip": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\retosdeprogramacion\\minusculasmayusculas\\minusculasmayusculas\\minusculasmayusculas.cpp",
+              "RelativeToolTip": "minusculasmayusculas\\minusculasmayusculas.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-10-28T16:06:41.083Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
