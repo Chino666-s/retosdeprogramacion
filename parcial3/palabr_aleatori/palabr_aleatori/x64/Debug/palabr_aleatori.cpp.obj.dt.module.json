@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "palabr_aleatori\\x64\\Debug\\palabr_aleatori.cpp.obj.dt.obj",
+            "outputs": [
+                "palabr_aleatori\\x64\\Debug\\palabr_aleatori.cpp.obj.dt.module.json",
+                "palabr_aleatori\\x64\\Debug\\palabr_aleatori.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

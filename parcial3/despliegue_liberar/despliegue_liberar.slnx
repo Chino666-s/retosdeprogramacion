@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="despliegue_liberar.vcxproj" Id="36e78ddf-4e41-4af3-ab15-79ecd78833a5" />
+</Solution>

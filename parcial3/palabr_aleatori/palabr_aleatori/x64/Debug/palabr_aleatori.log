@@ -1,0 +1,3 @@
+﻿  palabr_aleatori.cpp
+C:\Users\Chris\repo\3_PARCIAL\palabr_aleatori\palabr_aleatori.cpp(20,19): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  palabr_aleatori.vcxproj -> C:\Users\Chris\repo\3_PARCIAL\palabr_aleatori\x64\Debug\palabr_aleatori.exe

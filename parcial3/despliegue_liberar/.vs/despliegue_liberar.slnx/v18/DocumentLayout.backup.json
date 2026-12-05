@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Chris\\repo\\3_PARCIAL\\despliegue_liberar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Chris\\Desktop\\trab_clase\\conahorca01\\conahorca01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36E78DDF-4E41-4AF3-AB15-79ECD78833A5}|despliegue_liberar.vcxproj|C:\\Users\\Chris\\repo\\3_PARCIAL\\despliegue_liberar\\despliegue_liberar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{36E78DDF-4E41-4AF3-AB15-79ECD78833A5}|despliegue_liberar.vcxproj|solutionrelative:despliegue_liberar.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "conahorca01.cpp",
+              "DocumentMoniker": "C:\\Users\\Chris\\Desktop\\trab_clase\\conahorca01\\conahorca01.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\trab_clase\\conahorca01\\conahorca01.cpp",
+              "ToolTip": "C:\\Users\\Chris\\Desktop\\trab_clase\\conahorca01\\conahorca01.cpp",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\trab_clase\\conahorca01\\conahorca01.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-25T02:32:40.132Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "despliegue_liberar.cpp",
+              "DocumentMoniker": "C:\\Users\\Chris\\repo\\3_PARCIAL\\despliegue_liberar\\despliegue_liberar.cpp",
+              "RelativeDocumentMoniker": "despliegue_liberar.cpp",
+              "ToolTip": "C:\\Users\\Chris\\repo\\3_PARCIAL\\despliegue_liberar\\despliegue_liberar.cpp",
+              "RelativeToolTip": "despliegue_liberar.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwCAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-25T02:20:12.298Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

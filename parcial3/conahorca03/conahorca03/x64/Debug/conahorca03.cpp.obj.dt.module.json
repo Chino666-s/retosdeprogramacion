@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "conahorca03\\x64\\Debug\\conahorca03.obj",
+            "outputs": [
+                "conahorca03\\x64\\Debug\\conahorca03.cpp.obj.dt.module.json",
+                "conahorca03\\x64\\Debug\\conahorca03.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

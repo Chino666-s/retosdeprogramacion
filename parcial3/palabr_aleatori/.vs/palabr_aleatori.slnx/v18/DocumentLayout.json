@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\parcial3\\palabr_aleatori\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B0E79E1-0953-4374-9379-621E1B7709F6}|palabr_aleatori.vcxproj|C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\parcial3\\palabr_aleatori\\palabr_aleatori.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B0E79E1-0953-4374-9379-621E1B7709F6}|palabr_aleatori.vcxproj|solutionrelative:palabr_aleatori.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "palabr_aleatori.cpp",
+              "DocumentMoniker": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\parcial3\\palabr_aleatori\\palabr_aleatori.cpp",
+              "RelativeDocumentMoniker": "palabr_aleatori.cpp",
+              "ToolTip": "C:\\Users\\100196979\\Documents\\GitHub\\retosdeprogramacion\\parcial3\\palabr_aleatori\\palabr_aleatori.cpp",
+              "RelativeToolTip": "palabr_aleatori.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-25T01:53:15.435Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

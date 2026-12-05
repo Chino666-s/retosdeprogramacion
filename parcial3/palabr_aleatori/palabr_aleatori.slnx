@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="palabr_aleatori.vcxproj" Id="0b0e79e1-0953-4374-9379-621e1b7709f6" />
+</Solution>

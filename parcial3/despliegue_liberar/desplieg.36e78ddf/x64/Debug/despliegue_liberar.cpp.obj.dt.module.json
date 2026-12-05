@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "desplieg.36e78ddf\\x64\\Debug\\despliegue_liberar.obj",
+            "outputs": [
+                "desplieg.36e78ddf\\x64\\Debug\\despliegue_liberar.cpp.obj.dt.module.json",
+                "desplieg.36e78ddf\\x64\\Debug\\despliegue_liberar.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

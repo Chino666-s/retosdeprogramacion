@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "despliegue\\x64\\Debug\\despliegue.obj",
+            "outputs": [
+                "despliegue\\x64\\Debug\\despliegue.cpp.obj.dt.module.json",
+                "despliegue\\x64\\Debug\\despliegue.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
