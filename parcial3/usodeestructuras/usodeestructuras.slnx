@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="prueba3/prueba3.vcxproj" />
+  <Project Path="usodeestructuras/usodeestructuras.vcxproj" />
 </Solution>

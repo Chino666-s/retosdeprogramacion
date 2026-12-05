@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{2b3c60d2-1f95-46f6-9eb6-800c25df2bdf}</ProjectGuid>
-    <RootNamespace>prueba3</RootNamespace>
+    <ProjectGuid>{4222ee19-b94e-49ff-bec3-c95feeb64c9c}</ProjectGuid>
+    <RootNamespace>usodeestructuras</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -139,7 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="prueba3.cpp" />
+    <ClCompile Include="usodeestructuras.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
